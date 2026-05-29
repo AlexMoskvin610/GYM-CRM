@@ -1,7 +1,7 @@
 ### Gym CRM Platform
 
 Gym CRM Platform is a training Java-based CRM application designed for managing gym clients, training processes, and internal club operations.
-The project was created as a hands-on learning platform to practice backend development, REST API design, database integration, software testing, and teamwork workflows.
+The project was created as a hands-on learning platform to practice backend development,work with microservices REST API design, database integration, software testing, and teamwork workflows.
 
 ## Features
 
